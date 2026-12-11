@@ -188,6 +188,7 @@ body{
     gap: 30px;
     scrollbar-width: none;
     align-items: center;
+    /* padding-left: 15px; */
 }
 #contact{
     display: flex;
@@ -247,8 +248,8 @@ body{
     width: 75%;
     height: 100%;
     /* box-sizing: border-box; */
-    padding-right: 5px;
-    padding-left: 5px;
+    padding-right: 10px;
+    padding-left: 30px;
     /* border: 2px solid white; */
 }
 .right{
@@ -257,6 +258,7 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    padding-right: 30px;
 }
 
 .right button{
@@ -267,10 +269,15 @@ body{
     color: var(--fg-1);
     border: 2px solid var(--purple);
 }
+
+.right button:hover{
+    background-color: var(--purple);
+    color: var(--bg);
+}
+
 .right button:active{
     transform: scale(0.95);
 }
-
 
 
 
@@ -281,3 +288,10 @@ body{
  .myname:nth-child(2){color: var(--yellow);}
  .myname:nth-child(3){color: var(--aqua);}
  .myname:nth-child(4){color: var(--blue);}
+
+
+.cnts:hover{
+    background-color: var(--purple);
+    color: var(--bg);
+
+}
